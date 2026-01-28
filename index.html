@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="top-nav">
+        <ul>
+            
+            <li><a onclick="showSection('about')">About Me</a></li>
+            <li><a onclick="showSection('projects')">Projects</a></li>
+            <li><a onclick="showSection('skills')">Skills</a></li>
+            <li><a onclick="showSection('experience')">Experience</a></li>
+            <li><a onclick="showSection('certifications')">Certificates</a></li>
+          
+    </nav>
+    <!-- Hero Section -->
+  <header>
+    <div class="hero-container">
+      <img src="harshitha photo.jpeg" alt="Harshitha" class="profile-photo"/>
+      <div class="hero-text">
+        <h1>Hello, I'm <span>Harshitha K V</span></h1>
+       <p class="hero-subtitle">Final-year Computer Science Student | Data Science | Computer Vision | Development</p>
+      </div>
+    </div>
+  </header>
+  
+  <!-- About Section -->
+  <section id="about">
+<h2>About Me</h2>
+<p>
+Aspiring Data Analyst | Python • Power BI • SQL<br>
+I build data-driven dashboards and automate insights using Python and BI tools.
+</p>
+<ul>
+  <li>Strong in Python and Data analysis</li>
+  <li>Hands-on experience with Power BI and Tableau</li>
+  <li>Interested in real-world problem solving</li>
+</ul>
+</section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+  <h2>PROJECTS</h2>
+
+  <div class="projects-container">
+
+    <div class="project-card">
+      <h3>Real-Time Attendance Management System Using Webcam-Based Facial Recognition and Automated Parent Notification</h3>
+
+
+      <p><b>Problem:</b> Manual attendance systems are time-consuming, error-prone, and lack real-time communication with parents.</p>
+
+      <p><b>Tools:</b> Python, OpenCV, face_recognition, MySQL, SMTP</p>
+
+      <p><b>Your Role:</b> Designed and implemented system architecture, face encoding, recognition, and automated parent notifications.</p>
+
+      <img src="screenshots.jpg" alt="Project 1">
+
+      <a href="https://github.com/29Harshitha/-Attendance-Management-Using-Webcam-Based-Facial-Recognition-and-Automated-Parent-Notification" target="_blank">GitHub Link</a>
+    </div>
+
+    <div class="project-card">
+      <h3>Recovery of Metals from Industrial Sewage</h3>
+
+
+      <p><b>Problem:</b> Industrial sewage contains valuable metals that are wasted, causing pollution.</p>
+
+      <p><b>Tools:</b> Python, Chemical Process Modeling, Data Analysis</p>
+
+      <p><b>Your Role:</b> Developed hybrid chemical + computational solution achieving 70% metal recovery.</p>
+      <a href=https://github.com/29Harshitha/Recovery-of-Metals-from-industrial-waste-water target="_blank">GitHub Link</a>
+    </div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+
+      <div class="skills-box">
+        <h3>Technical Skills</h3>
+        <div class="skill-bar"><span>HTML</span><div class="bar"><div class="fill html"></div></div></div>
+        <div class="skill-bar"><span>CSS</span><div class="bar"><div class="fill css"></div></div></div>
+        <div class="skill-bar"><span>Python</span><div class="bar"><div class="fill python"></div></div></div>
+        <div class="skill-bar"><span>MongoDB</span><div class="bar"><div class="fill mongodb"></div></div></div>
+        <div class="skill-bar"><span>Power BI</span><div class="bar"><div class="fill powerbi"></div></div></div>
+        <div class="skill-bar"><span>Tableau</span><div class="bar"><div class="fill tableau"></div></div></div>
+        <div class="skill-bar"><span>Sql</span><div class="bar"><div class="fill tableau"></div></div></div>
+      </div>
+
+      <div class="skills-box">
+        <h3>Professional Skills</h3>
+        <div class="circle-skill"><span>Creativity</span><div class="circle" style="--percent:90"></div></div>
+        <div class="circle-skill"><span>Communication</span><div class="circle" style="--percent:65"></div></div>
+        <div class="circle-skill"><span>Problem Solving</span><div class="circle" style="--percent:75"></div></div>
+        <div class="circle-skill"><span>Teamwork</span><div class="circle" style="--percent:85"></div></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <h2>Internship Experience</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-icon"><i class="fas fa-brain"></i></div>
+        <div class="timeline-content">
+          <h3>Cognifyz Technologies</h3>
+          <p>Data Science Intern | Jun–Jul 2025</p>
+          <p>Applied Python & ML for automation; improved workflow efficiency.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-icon"><i class="fas fa-code"></i></div>
+        <div class="timeline-content">
+          <h3>Proxenix</h3>
+          <p>Web Development Intern | Jul 2025</p>
+          <p>Optimized website architecture and load time using HTML, CSS, JS.</p>
+        </div>
+         </div>
+      <div class="timeline-item">
+        <div class="timeline-icon"><i class="fas fa-shield-alt"></i></div>
+        <div class="timeline-content">
+          <h3>Elewayte</h3>
+          <p>Cyber Security Intern | Jul–Aug 2025</p>
+          <p>Performed penetration testing and resolved 15+ vulnerabilities.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-icon"><i class="fas fa-chart-line"></i></div>
+        <div class="timeline-content">
+          <h3>Adverk</h3>
+          <p>Data Science Intern | Aug 2023</p>
+          <p>Applied EDA and visualization techniques for actionable insights.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications">
+  <h2>Certifications & Achievements</h2>
+
+  <ul>
+    <li>
+      IBM — Certificate of recognition (oct 2025)<br>
+      <a href="https://drive.google.com/file/d/1VjJofAvgdrIDJG3dJEbP5VkgShInyVlL/view?usp=drivesdk" target="_blank">
+        View Certificate
+      </a>
+    </li>
+    <li>
+      she can Foundation — Certificate of Selection (sep 2025)<br>
+      <a href="https://drive.google.com/file/d/1slLj5wUsgwDASF7TyT-1ek08USJQu_5E/view?usp=drivesdk" target="_blank">
+        View Certificate
+      </a>
+    </li>
+   
+    <li>
+      Hedera Hashgraph — Hashgraph Developer Course (Aug 2025)<br>
+      <a href="https://drive.google.com/file/d/1HoUgZmsxRe6yp_IiwvOPWKH_EmJVujzW/view?usp=drivesdk" target="_blank">
+        View Certificate
+      </a>
+    </li>
+
+    <li>
+      NayePankh Foundation — Certificate of Selection (Aug 2025)<br>
+      <a href="https://drive.google.com/file/d/1w2jN4TH2D-BFebl5pQzosEH5y_3IApxR/view?usp=drivesdk" target="_blank">
+        View Certificate
+      </a>
+    </li>
+    <li>
+      Deloitte (Forage) — Data Analytics Virtual Internship (Jun 2025)<br>
+      <a href="https://drive.google.com/file/d/1oFyl5T_bCfaVNNVKb29RjCJ_jundbSz2/view?usp=drivesdk" target="_blank">
+        View Certificate
+      </a>
+    </li>
+    
+  </ul>
+</section>
+</body>
+</html>
+<head>
+  <link rel="stylesheet" href="https:                                                                     
+</head>
+
+<footer>
+ <section id="contact">
+  <h2>Contact Me</h2>
+
+  <p>
+    📧 Email:
+    <a href="mailto:harshithakv.22ds@saividya.ac.in">
+      harshithakv.22ds@saividya.ac.in
+    </a>
+  </p>
+
+  <p>
+    📞 Phone:
+    <a href="tel:+919482447644">
+      +91 9482447644
+    </a>
+  </p>
+
+  <p>
+    💼 LinkedIn:
+    <a href="https://www.linkedin.com/in/harshithakv2003" target="_blank">
+      View Profile
+    </a>
+  </p>
+
+  <p>
+    💻 GitHub:
+    <a href="https://github.com/29Harshitha" target="_blank">
+      github.com/29Harshitha
+    </a>
+  </p>
+
+  
+</section>
+</footer>
+
+    <!-- JAVASCRIPT FOR SECTION SWITCH -->
+    <script>
+        function showSection(id) {
+            const sections = document.querySelectorAll(".section");
+
+            sections.forEach(sec => sec.classList.remove("active"));
+
+            document.getElementById(id).classList.add("active");
+            window.scrollTo(0, 0);
+        }
+    </script>
+
+</body>
+</html>
